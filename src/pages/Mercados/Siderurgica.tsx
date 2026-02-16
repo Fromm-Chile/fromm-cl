@@ -39,17 +39,20 @@ export const Siderurgica = () => {
         <img
           src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/perfilesmetal.jpeg"
           className="h-[400px] w-[400px]"
-          alt="perfiles metal"
+          alt="Perfiles metálicos flejados con zunchos de acero"
+          loading="lazy"
         />
         <img
           src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/rollosalambre.jpeg"
           className="h-[400px] w-[400px]"
-          alt="rollos alambre"
+          alt="Rollos de alambre asegurados con zunchos FROMM"
+          loading="lazy"
         />
         <img
           src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/rollosacerozuncho.jpeg"
           className="h-[400px] w-[400px]"
-          alt="rollos acero zuncho"
+          alt="Rollos de acero flejados para industria siderúrgica"
+          loading="lazy"
         />
       </section>
       <section className="mb-24 py-10">
@@ -78,29 +81,29 @@ export const Siderurgica = () => {
           </p>
           <ul className="flex flex-col gap-5 my-5">
             <li className="flex gap-2 items-start">
-              <img src="/icons/checkList.svg" />
+              <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
               <p>La gran diversidad de formas de carga;</p>
             </li>
             <li className="flex gap-2 items-start">
-              <img src="/icons/checkList.svg" />
+              <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
               <p>Corrosión y oxidación del metal;</p>
             </li>
             <li className="flex gap-2 items-start">
-              <img src="/icons/checkList.svg" />
+              <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
               <p>Peso de los productos;</p>
             </li>
             <li className="flex gap-2 items-start">
-              <img src="/icons/checkList.svg" />
+              <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
               <p>Plazos de entrega cortos;</p>
             </li>
             <li className="flex gap-2 items-start">
-              <img src="/icons/checkList.svg" />
+              <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
               <p>
                 La influencia del polvo de acero en las condiciones de trabajo;
               </p>
             </li>
             <li className="flex gap-2 items-start">
-              <img src="/icons/checkList.svg" />
+              <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
               <p>Seguridad y ergonomía de los empleados;</p>
             </li>
           </ul>

@@ -17,7 +17,7 @@ export const InfoProductCard = ({
 }: InfoProductCardProps) => {
   return (
     <div className="bg-white px-5 py-8 my-5 rounded-md hover:shadow-2xl hover:border-2 hover:border-red transition-all ease duration-500 border border-primaryGray">
-      <img src={srcImg} alt={alt} />
+      <img src={srcImg} alt={alt} loading="lazy" />
       <div>
         <p className="tracking-widest text-red font-extralight text-lg">
           {solution}

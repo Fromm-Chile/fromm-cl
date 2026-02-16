@@ -47,7 +47,9 @@ export const HoverEffect = ({
           <Card className="text-center hover:shadow-lg">
             <img
               src={item.img}
+              alt={`Solución de embalaje ${item.name} - FROMM Chile`}
               className="w-full md:h-[450px] h-[250px] object-contain"
+              loading="lazy"
             />
             <CardTitle>{item.name}</CardTitle>
           </Card>

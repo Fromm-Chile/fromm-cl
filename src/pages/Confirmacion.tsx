@@ -11,7 +11,7 @@ export const Confirmacion = () => {
           Tu solicitud ha sido enviada con éxito, te contactaremos a la
           brevedad.
         </p>
-        <img src="/icons/sent-mail.svg" className="w-[300px] h-[300px]" />
+        <img src="/icons/sent-mail.svg" alt="Mensaje enviado exitosamente" className="w-[300px] h-[300px]" />
       </div>
       <div className="flex justify-center">
         <Button

@@ -141,8 +141,8 @@ export const Zunchos = () => {
           <div className="mb-20 md:w-[50%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/frommstraps.jpeg"
-              alt="maquina-enzunchadora"
-              className=""
+              alt="Zunchos de PET y acero FROMM para embalaje industrial"
+              loading="lazy"
             />
           </div>
         </div>
@@ -180,7 +180,8 @@ export const Zunchos = () => {
           <div className="mb-20">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/rolloszunchos.jpg"
-              alt="rollos-zunchos"
+              alt="Rollos de zunchos de PET reciclables FROMM"
+              loading="lazy"
             />
           </div>
         </div>
@@ -205,7 +206,8 @@ export const Zunchos = () => {
           <div>
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/automaticstrapping.jpeg"
-              alt="enzunchado-automatico"
+              alt="Máquina flejadora automática FROMM"
+              loading="lazy"
             />
           </div>
         </div>

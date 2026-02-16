@@ -31,6 +31,7 @@ export const Card = React.memo(
           src={card.src}
           alt={card.title}
           className="object-cover absolute inset-0 h-full w-full"
+          loading="lazy"
         />
         <div
           className={cn(

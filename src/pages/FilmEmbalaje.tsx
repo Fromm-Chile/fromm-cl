@@ -111,8 +111,9 @@ export const FilmEmbalaje = () => {
           <div className="mb-20 md:w-[70%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/filmfoto1.webp"
-              alt="film-embalaje"
+              alt="Film de embalaje estirable FROMM"
               className="md:min-h-[400px] md:max-h-[450px] object-cover"
+              loading="lazy"
             />
           </div>
         </div>
@@ -149,8 +150,8 @@ export const FilmEmbalaje = () => {
           <div className="mb-20 md:w-[70%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/filmfoto2.webp"
-              alt="film-embalaje"
-              className=""
+              alt="Máquina envolvedora de film estirable FROMM"
+              loading="lazy"
             />
           </div>
         </div>

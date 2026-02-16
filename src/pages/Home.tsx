@@ -6,16 +6,16 @@ import { CustomSelect } from "../components/commons/CustomSelect";
 export const Home = () => {
   return (
     <>
-      <title>Fromm Chile</title>
+      <title>FROMM Chile | Soluciones de Embalaje Industrial - Zunchos, Envolvedoras y Airpads</title>
       <meta
         name="description"
-        content="información de la empresa y productos"
+        content="FROMM Chile - Especialistas en soluciones de embalaje industrial: zunchos de acero y poliéster, envolvedoras de stretch film, airpads y máquinas flejadoras. Representantes de FROMM Suiza en Chile."
       />
       <section>
         <div className="relative">
           <img
             src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/homeFoto.jpeg"
-            alt="home-picture"
+            alt="Planta de embalaje industrial FROMM Chile"
             className="w-full h-[450px] object-cover lg:hidden"
           />
           <video
@@ -28,9 +28,9 @@ export const Home = () => {
           <div className="absolute z-50 bg-[#E52D38] mix-blend-multiply h-10 w-full bottom-0 lg:bottom-[-1rem] lg:w-[40%] lg:h-[300px] lg:left-16"></div>
           <div className="hidden lg:block absolute z-50 h-10 w-full bottom-0 lg:w-[40%] lg:h-[300px] lg:left-16">
             <div className="flex flex-col items-center justify-start mt-14 h-full">
-              <h2 className="text-white font-bold lg:text-[20px] xl:text-[26px]">
+              <p className="text-white font-bold lg:text-[20px] xl:text-[26px]">
                 FROMM CHILE
-              </h2>
+              </p>
               <p className="text-white font-extralight lg:text-[20px] xl:text-[26px]">
                 EMBALAJE CON INNOVACIÓN Y PRECISIÓN
               </p>
@@ -44,11 +44,13 @@ export const Home = () => {
                   <img
                     className="transition-transform duration-300 group-hover:-translate-x-2"
                     src="/icons/chevronRight.svg"
+                    alt=""
+                    aria-hidden="true"
                   />
                   <div>
-                    <h3 className="font-medium text-white text-xs">
+                    <p className="font-medium text-white text-xs">
                       SOLUCIONES
-                    </h3>
+                    </p>
                     <p className="text-white font-bold text-sm xl:text-base">
                       ZUNCHOS
                     </p>
@@ -60,12 +62,14 @@ export const Home = () => {
                   <img
                     className="transition-transform duration-300 group-hover:-translate-x-2"
                     src="/icons/chevronRight.svg"
+                    alt=""
+                    aria-hidden="true"
                   />
 
                   <div>
-                    <h3 className="font-medium text-white text-xs">
+                    <p className="font-medium text-white text-xs">
                       SOLUCIONES
-                    </h3>
+                    </p>
                     <p className="text-white font-bold xl:text-base">AIRPADS</p>
                   </div>
                 </Link>
@@ -78,11 +82,13 @@ export const Home = () => {
                   <img
                     className="transition-transform duration-300 group-hover:-translate-x-2"
                     src="/icons/chevronRight.svg"
+                    alt=""
+                    aria-hidden="true"
                   />
                   <div>
-                    <h3 className="font-medium text-white text-xs">
+                    <p className="font-medium text-white text-xs">
                       SOLUCIONES
-                    </h3>
+                    </p>
                     <p className="text-white font-bold text-sm xl:text-base">
                       SERVICIO TECNICO
                     </p>
@@ -107,9 +113,11 @@ export const Home = () => {
                 <img
                   className="transition-transform duration-300 group-hover:-translate-x-2"
                   src="/icons/chevronRight.svg"
+                  alt=""
+                  aria-hidden="true"
                 />
                 <div>
-                  <h3 className="font-medium text-textGray">SOLUCIONES</h3>
+                  <p className="font-medium text-textGray">SOLUCIONES</p>
                   <p>ZUNCHOS</p>
                 </div>
               </Link>
@@ -119,10 +127,12 @@ export const Home = () => {
                 <img
                   className="transition-transform duration-300 group-hover:-translate-x-2"
                   src="/icons/chevronRight.svg"
+                  alt=""
+                  aria-hidden="true"
                 />
 
                 <div>
-                  <h3 className="font-medium text-textGray">SOLUCIONES</h3>
+                  <p className="font-medium text-textGray">SOLUCIONES</p>
                   <p>HERRAMIENTAS</p>
                 </div>
               </Link>
@@ -135,9 +145,11 @@ export const Home = () => {
                 <img
                   className="transition-transform duration-300 group-hover:-translate-x-2"
                   src="/icons/chevronRight.svg"
+                  alt=""
+                  aria-hidden="true"
                 />
                 <div>
-                  <h3 className="font-medium text-textGray">SOLUCIONES</h3>
+                  <p className="font-medium text-textGray">SOLUCIONES</p>
                   <p>SERVICIO TECNICO</p>
                 </div>
               </Link>
@@ -154,14 +166,15 @@ export const Home = () => {
               </p>
               <p className="text-2xl font-bold text-textGray">FROMM CHILE</p>
               <p className="text-2xl font-extralight text-textGray text-left">
-                TRANSFORMAMOS EL EMBAJALE EN UNA EXPERIENCIA
+                TRANSFORMAMOS EL EMBALAJE EN UNA EXPERIENCIA
               </p>
             </div>
             <div className="flex flex-col gap-8 justify-center items-center lg:flex-col-reverse lg:w-[50%]">
               <img
                 className="border-b-2 border-black lg:h-36"
                 src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/equipoFromm.webp"
-                alt="fromm-team"
+                alt="Equipo de trabajo FROMM Chile"
+                loading="lazy"
               />
               <p className="font-extralight text-lg text-textGray text-justify">
                 El grupo FROMM desarrolla y fabrica diferentes sistemas de
@@ -173,7 +186,7 @@ export const Home = () => {
               </p>
             </div>
           </div>
-          <Button link="/" className="mb-12 mt-[-28px] w-[170px] m-auto">
+          <Button link="/contacto" className="mb-12 mt-[-28px] w-[170px] m-auto">
             CONTÁCTANOS
           </Button>
         </section>
@@ -183,11 +196,11 @@ export const Home = () => {
         </div>
         <section className="bg-primaryGray mb-24 py-10">
           <div className="max-w-[75%] m-auto flex flex-col gap-5">
-            <h3 className="font-extralight text-xl text-red tracking-widest">
+            <h2 className="font-extralight text-xl text-red tracking-widest">
               INDUSTRIAS
-            </h3>
+            </h2>
             <p className="text-textGray font-semibold text-2xl text-left">
-              ENTREGAMOS LA SOLUCION PERFECTA PARA CADA MERCADO
+              ENTREGAMOS LA SOLUCIÓN PERFECTA PARA CADA MERCADO
             </p>
             <p className="text-justify">
               Desde la industria del hormigón hasta los centros de distribución
@@ -204,9 +217,9 @@ export const Home = () => {
         </section>
         <section className="mb-24 py-10">
           <div className="max-w-[75%] m-auto flex flex-col gap-5 lg:max-w-[60%] text-justify lg:font-light">
-            <h3 className="text-textGray font-semibold text-2xl text-left">
+            <h2 className="text-textGray font-semibold text-2xl text-left">
               ESPECIALISTAS EN SOLUCIONES DE EMBALAJE
-            </h3>
+            </h2>
             <p className="text-justify">
               Somos FROMM, especialistas en soluciones de embalaje. Desde
               nuestra sede central en Suiza, nuestros especialistas trabajan día
@@ -243,8 +256,8 @@ export const Home = () => {
           <div className="my-10 md:my-20">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/fromm-mundo.svg"
-              alt="maquina-enzunchadora"
-              className=""
+              alt="Mapa de presencia global de FROMM en más de 50 países"
+              loading="lazy"
             />
           </div>
         </section>

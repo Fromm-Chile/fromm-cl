@@ -108,13 +108,13 @@ export const ProductDetails = () => {
                     onClick={prevSlide}
                     className="hidden group-hover:block absolute bottom-[50%] translate-y-[50%] cursor-pointer hover:scale-125"
                   >
-                    <img src="/icons/slideLeft.svg" />
+                    <img src="/icons/slideLeft.svg" alt="Anterior" />
                   </div>
                   <div
                     onClick={nextSlide}
                     className="hidden group-hover:block absolute bottom-[50%] right-0 translate-y-[50%] cursor-pointer hover:scale-125 transition-all ease duration-500"
                   >
-                    <img src="/icons/slideRight.svg" />
+                    <img src="/icons/slideRight.svg" alt="Siguiente" />
                   </div>
                 </div>
                 <div className="flex justify-start mt-4 gap-2">
@@ -272,7 +272,7 @@ export const ProductDetails = () => {
                       (item, index) => (
                         <div key={index} className="flex justify-between mb-5">
                           <div className="flex gap-2 items-center">
-                            <img src="/icons/checkList.svg" />
+                            <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
                             <p>{item}</p>
                           </div>
                         </div>
@@ -295,7 +295,7 @@ export const ProductDetails = () => {
                       </div>
                       <div className="w-[35%] cursor-pointer">
                         <a href={item.link} target="_blank" rel="noreferrer">
-                          <img src="/icons/download.svg" />
+                          <img src="/icons/download.svg" alt="" aria-hidden="true" />
                         </a>
                       </div>
                     </div>

@@ -22,13 +22,13 @@ const footerNavData: FooterNavDataType[] = [
     id: 1,
     name: "PRODUCTOS",
     subSeccion: [
-      { id: 1, name: "Accesorios de Embalaje", link: "/productos" },
-      { id: 2, name: "Airpads", link: "/productos" },
-      { id: 3, name: "Herramientas de Apoyo", link: "/productos" },
-      { id: 4, name: "Máquinas Envolvedoras", link: "/productos" },
-      { id: 5, name: "Máquinas y Heramientas", link: "/productos" },
-      { id: 6, name: "Sistemas de Embalaje", link: "/productos" },
-      { id: 7, name: "Zunchos", link: "/productos" },
+      { id: 1, name: "Accesorios de Embalaje", link: "/productos?categoria=accesorios" },
+      { id: 2, name: "Airpads", link: "/airpads" },
+      { id: 3, name: "Herramientas de Apoyo", link: "/productos?categoria=herramientas" },
+      { id: 4, name: "Máquinas Envolvedoras", link: "/envolvedora" },
+      { id: 5, name: "Máquinas y Herramientas", link: "/zunchos-herramientas" },
+      { id: 6, name: "Sistemas de Embalaje", link: "/productos?categoria=sistemas" },
+      { id: 7, name: "Zunchos", link: "/zunchos-herramientas" },
     ],
   },
   {
@@ -76,7 +76,7 @@ export const Layout = () => {
         >
           <img
             src="/icons/whatsapp.svg"
-            alt="mensajeria-movil"
+            alt="Contactar por WhatsApp"
             className="lg:w-20 lg:h-20 w-16 h-16 hover:border-2 hover:border-red hover:shadow-2xl hover:rounded-xl transition-all duration-300 ease-in-out"
           />
         </a>
@@ -107,25 +107,25 @@ export const Layout = () => {
             <li className="mb-2 hover:font-bold cursor-pointer">
               <Link className="flex items-center" to="/soluciones">
                 <p>Soluciones</p>
-                <img src="/icons/chevronRightSmall.svg" />
+                <img src="/icons/chevronRightSmall.svg" alt="" aria-hidden="true" />
               </Link>
             </li>
             <li className="mb-2 hover:font-bold cursor-pointer">
               <Link className="flex items-center" to="/mercados">
                 <p>Mercados</p>
-                <img src="/icons/chevronRightSmall.svg" />
+                <img src="/icons/chevronRightSmall.svg" alt="" aria-hidden="true" />
               </Link>
             </li>
             <li className="mb-2 hover:font-bold cursor-pointer">
               <Link className="flex items-center" to="/nosotros">
                 <p>Acerca de Fromm</p>
-                <img src="/icons/chevronRightSmall.svg" />
+                <img src="/icons/chevronRightSmall.svg" alt="" aria-hidden="true" />
               </Link>
             </li>
             <li className="mb-2 hover:font-bold cursor-pointer">
               <Link className="flex items-center" to="/productos">
                 <p>Productos</p>
-                <img src="/icons/chevronRightSmall.svg" />
+                <img src="/icons/chevronRightSmall.svg" alt="" aria-hidden="true" />
               </Link>
             </li>
           </ul>
@@ -155,7 +155,7 @@ export const Layout = () => {
         </div>
         <div className="border-t-[1px] border-black mb-24 mx-8 lg:w-[95%] lg:text-center lg:mb-0">
           <p className="text-textGray font-light mt-4">
-            © 2025 Fromm Chile. Todos los derechos reservados.
+            © 2026 Fromm Chile. Todos los derechos reservados.
           </p>
         </div>
         <div
@@ -189,11 +189,11 @@ export const Layout = () => {
             </div>
             <div className="border-[1px] border-red px-6 py-2 mt-8 rounded-lg m-auto max-w-[90%]">
               <div className="flex items-center justify-start gap-4 mb-2">
-                <img src="/icons/Layout/phone.svg" height={30} width={30} />
+                <img src="/icons/Layout/phone.svg" height={30} width={30} alt="" aria-hidden="true" />
                 <p className="text-textGray font-light">+56 2 2571 1100</p>
               </div>
               <div className="flex items-center justify-start gap-4">
-                <img src="/icons/Layout/mail.svg" height={30} width={30} />
+                <img src="/icons/Layout/mail.svg" height={30} width={30} alt="" aria-hidden="true" />
                 <a
                   href="mailto:contacto@fromm-pack.cl"
                   onClick={() => setIsOpen(false)}
@@ -203,7 +203,7 @@ export const Layout = () => {
                 </a>
               </div>
               <div className="flex items-center justify-start gap-4 ml-[-9px]">
-                <img src="/icons/money.svg" />
+                <img src="/icons/money.svg" alt="" aria-hidden="true" />
                 <Link
                   to="/cotizacion"
                   className="ml-[-10px]"
@@ -236,6 +236,7 @@ export const Layout = () => {
             >
               <img
                 src={isOpen ? "/icons/closeMob.svg" : "/icons/menuMob.svg"}
+                alt={isOpen ? "Cerrar menú" : "Abrir menú"}
               />
             </div>
             <div>

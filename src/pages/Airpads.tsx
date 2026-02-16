@@ -95,8 +95,9 @@ const Airpads = () => {
           <div className="mb-20 md:w-[70%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/airpadpaper.webp"
-              alt="papel-airpad"
+              alt="Material de relleno de papel Airpad FROMM"
               className="md:min-h-[400px] md:max-h-[450px] object-cover"
+              loading="lazy"
             />
           </div>
         </div>
@@ -124,8 +125,8 @@ const Airpads = () => {
           <div className="mb-20 md:w-[40%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/papermachine.jpg"
-              alt="maquina-enzunchadora"
-              className=""
+              alt="Máquina llenadora de papel FROMM"
+              loading="lazy"
             />
           </div>
         </div>
@@ -176,8 +177,9 @@ const Airpads = () => {
           <div className="mb-20 md:w-[70%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/airpadzoom.jpeg"
-              alt="plastic-airpad"
+              alt="Cojines de aire Airpad de plástico para protección de productos"
               className="md:min-h-[400px] md:max-h-[450px] object-cover"
+              loading="lazy"
             />
           </div>
         </div>
@@ -211,8 +213,9 @@ const Airpads = () => {
           <div className="mb-20 md:w-[70%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/airpadhorizontal.jpeg"
-              alt="airpad-horizontal"
+              alt="Máquina de cojines de aire Airpad FROMM"
               className="md:min-h-[400px] md:max-h-[450px] object-cover"
+              loading="lazy"
             />
           </div>
         </div>

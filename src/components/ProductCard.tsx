@@ -25,6 +25,7 @@ export const ProductCard = ({
             src={srcImg}
             alt={alt}
             className="h-[250px] w-[250px] m-auto object-contain"
+            loading="lazy"
           />
           <div>
             <p className="tracking-widest text-red font-extralight text-lg">

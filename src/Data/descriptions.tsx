@@ -39,23 +39,23 @@ export const airpadAp100 = {
       </h2>
       <ul className="flex flex-col gap-5 my-5">
         <li className="flex gap-2 items-center">
-          <img src="/icons/checkList.svg" />
+          <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
           <p>Puede trabajar con él rápidamente en la estación de embalaje</p>
         </li>
         <li className="flex gap-2 items-center">
-          <img src="/icons/checkList.svg" />
+          <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
           <p>Higiénico en su uso</p>
         </li>
         <li className="flex gap-2 items-center">
-          <img src="/icons/checkList.svg" />
+          <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
           <p>Sistemas ergonómicos</p>
         </li>
         <li className="flex gap-2 items-center">
-          <img src="/icons/checkList.svg" />
+          <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
           <p>Poco desperdicio después del uso</p>
         </li>
         <li className="flex gap-2 items-center">
-          <img src="/icons/checkList.svg" />
+          <img src="/icons/checkList.svg" alt="" aria-hidden="true" />
           <p>
             Flexible en su uso, fácil de usar para los empleados del almacén
           </p>

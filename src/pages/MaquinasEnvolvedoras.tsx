@@ -110,7 +110,8 @@ export const MaquinasEnvolvedoras = () => {
           <div className="mb-20 md:w-[40%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/fotoenvolvedora3.jpeg"
-              alt="maquina-envolvedora"
+              alt="Máquina envolvedora de stretch film FROMM"
+              loading="lazy"
             />
           </div>
         </div>
@@ -141,8 +142,8 @@ export const MaquinasEnvolvedoras = () => {
           <div className="mb-20 md:w-[40%]">
             <img
               src="https://pub-873e7884cc3b416fa7c9d881d5d16822.r2.dev/envolvedorafoto2.webp"
-              alt="maquina-envolvedora"
-              className=""
+              alt="Solución de envoltura FROMM para empresas"
+              loading="lazy"
             />
           </div>
         </div>

@@ -40,6 +40,7 @@ export const InfoBanner = ({
             src={srcImg}
             alt={alt}
             className="md:h-[520px] h-[200px] w-full md:w-full md:object-cover"
+            loading="lazy"
           />
         )}
         <div className="parent p-6 text-white bg-red flex flex-col gap-1 md:gap-5 md:w-[40%] md:absolute md:bottom-[-20px] md:left-[40px] md:mix-blend-hard-light md:z-50 md:rounded-lg">
